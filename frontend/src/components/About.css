@@ -1,0 +1,47 @@
+.about {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.about__text {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+  max-width: 42rem;
+}
+
+.about__objective {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding-left: var(--space-4);
+  border-left: 3px solid var(--accent);
+}
+
+.about__facts {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+}
+
+.about__facts dl {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+}
+
+.about__fact {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.about__fact dd {
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  .about {
+    grid-template-columns: 1.4fr 1fr;
+    gap: var(--space-8);
+  }
+}

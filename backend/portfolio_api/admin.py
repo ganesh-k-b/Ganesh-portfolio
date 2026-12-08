@@ -1,0 +1,21 @@
+from django.contrib import admin
+
+from .models import ContactMessage
+
+
+@admin.register(ContactMessage)
+class ContactMessageAdmin(admin.ModelAdmin):
+    """Read-only inbox: messages can be viewed and deleted, not created or edited."""
+
+    list_display = ("subject", "name", "email", "created_at")
+    list_filter = ("created_at",)
+    search_fields = ("name", "email", "subject", "message")
+    ordering = ("-created_at",)
+    list_per_page = 25
+    readonly_fields = ("name", "email", "subject", "message", "created_at")
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False

@@ -1,0 +1,57 @@
+.certs {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.certs__card {
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+}
+
+.certs__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: var(--space-2);
+  font-size: 1.25rem;
+  color: var(--accent);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.certs__issuer {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.certs__date {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  color: var(--text-muted);
+}
+
+.certs__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  font-size: var(--text-small);
+  font-weight: 500;
+}
+
+@media (min-width: 640px) {
+  .certs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .certs {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+}

@@ -1,0 +1,47 @@
+.education {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.education__card {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.education__icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.25rem;
+  color: var(--accent);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.education__body {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.education__institution {
+  font-weight: 500;
+}
+
+.education__meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  color: var(--text-muted);
+}
+
+@media (min-width: 768px) {
+  .education {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-5);
+  }
+}
