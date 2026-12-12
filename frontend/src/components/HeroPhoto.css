@@ -1,0 +1,57 @@
+.hero-photo {
+  --photo-radius: 24px;
+  --photo-border: 3px;
+
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  width: min(100%, 18rem);
+  justify-self: center;
+}
+
+/* Soft accent glow behind the frame */
+.hero-photo::before {
+  content: '';
+  position: absolute;
+  inset: 8% 6%;
+  z-index: -1;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-radius: var(--photo-radius);
+  opacity: 0.28;
+  filter: blur(36px);
+}
+
+:root[data-theme='light'] .hero-photo::before {
+  opacity: 0.2;
+}
+
+/* Gradient border: the frame's background shows through its padding */
+.hero-photo__frame {
+  aspect-ratio: 4 / 5;
+  padding: var(--photo-border);
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-radius: var(--photo-radius);
+  box-shadow: var(--shadow-hover);
+}
+
+.hero-photo__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%; /* keep the face in frame if the box shape ever changes */
+  background: var(--surface-2); /* shown while the image loads */
+  border-radius: calc(var(--photo-radius) - var(--photo-border));
+}
+
+@media (min-width: 640px) {
+  .hero-photo {
+    width: min(100%, 22rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-photo {
+    width: min(100%, 24rem);
+  }
+}
