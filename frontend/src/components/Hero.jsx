@@ -1,6 +1,10 @@
 import { FiArrowRight, FiDownload, FiMail } from 'react-icons/fi'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
+<<<<<<< HEAD
 import HeroPhoto from './HeroPhoto'
+=======
+import HeroCard from './HeroCard'
+>>>>>>> origin/main
 import { profile } from '../data/portfolio'
 import './Hero.css'
 
@@ -58,7 +62,11 @@ function Hero() {
           </ul>
         </div>
 
+<<<<<<< HEAD
         <HeroPhoto />
+=======
+        <HeroCard />
+>>>>>>> origin/main
       </div>
     </section>
   )

@@ -7,7 +7,11 @@ function Experience() {
   return (
     <Section
       id="experience"
+<<<<<<< HEAD
       index={4}
+=======
+      index={3}
+>>>>>>> origin/main
       eyebrow="experience"
       title="Internship experience"
       intro="Hands-on experience from internships, newest first."

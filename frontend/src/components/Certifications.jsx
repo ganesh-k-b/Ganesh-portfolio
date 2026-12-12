@@ -5,7 +5,11 @@ import './Certifications.css'
 
 function Certifications() {
   return (
+<<<<<<< HEAD
     <Section id="certifications" index={7} eyebrow="certifications" title="Certifications">
+=======
+    <Section id="certifications" index={6} eyebrow="certifications" title="Certifications">
+>>>>>>> origin/main
       <div className="certs">
         {certifications.map((cert) => (
           <article key={cert.name} className="card certs__card reveal">
