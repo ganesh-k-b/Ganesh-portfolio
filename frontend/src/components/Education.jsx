@@ -5,11 +5,7 @@ import './Education.css'
 
 function Education() {
   return (
-<<<<<<< HEAD
     <Section id="education" index={6} eyebrow="education" title="Education">
-=======
-    <Section id="education" index={5} eyebrow="education" title="Education">
->>>>>>> origin/main
       <div className="education">
         {education.map((item) => (
           <article key={item.title} className="card education__card reveal">

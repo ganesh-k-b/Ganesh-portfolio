@@ -26,11 +26,7 @@ function Skills() {
             </ul>
             {group.learning && (
               <p className="skills__note text-muted">
-<<<<<<< HEAD
                 Currently learning. Not yet used in my projects.
-=======
-                Learning now, and used in this portfolio project.
->>>>>>> origin/main
               </p>
             )}
           </article>

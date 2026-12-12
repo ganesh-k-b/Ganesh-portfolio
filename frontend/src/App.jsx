@@ -2,10 +2,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
-<<<<<<< HEAD
 import Cloud from './components/Cloud'
-=======
->>>>>>> origin/main
 import Experience from './components/Experience'
 import Projects from './components/Projects'
 import Education from './components/Education'
@@ -38,10 +35,7 @@ function App() {
         <Hero />
         <About />
         <Skills />
-<<<<<<< HEAD
         <Cloud />
-=======
->>>>>>> origin/main
         <Experience />
         <Projects />
         <Education />

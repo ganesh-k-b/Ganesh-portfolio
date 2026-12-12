@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # Ganesh K B: Portfolio
-=======
-# Ganesh K B: Full-Stack Portfolio
->>>>>>> origin/main
 
 A personal portfolio with a **React (Vite)** frontend, a **Django REST Framework** backend and a **MySQL** database.
 The contact form sends a validated message through Axios to Django, which stores it in MySQL. You read the messages privately in the Django admin; they are never exposed through the API.
@@ -12,12 +8,8 @@ Ganesh_Portfolio/
 ├── frontend/               React + Vite (deploy to Vercel)
 │   ├── public/             favicon.svg, Ganesh_K_B_Resume.pdf
 │   └── src/
-<<<<<<< HEAD
 │       ├── assets/         ganesh-profile.jpg (hero photo)
 │       ├── components/     Navbar, Hero, HeroPhoto, About, Skills, Cloud, Experience, Projects,
-=======
-│       ├── components/     Navbar, Hero, About, Skills, Experience, Projects,
->>>>>>> origin/main
 │       │   └── ui/         Education, Certifications, Contact, Footer + shared UI
 │       ├── data/portfolio.js   ALL portfolio content lives here
 │       ├── hooks/          theme, scroll reveal, active section, toast
@@ -139,7 +131,6 @@ Everything shown on the site is in **`frontend/src/data/portfolio.js`**. Items t
 
 | To add… | Edit |
 |---|---|
-<<<<<<< HEAD
 | A project's "View Project" link | change `repoUrl` for that project (all three are set) |
 | A certificate link or date | set `url` / `date` on that certificate |
 | Elewate internship dates | set `dates` on the AWS Cloud Intern entry |
@@ -147,13 +138,6 @@ Everything shown on the site is in **`frontend/src/data/portfolio.js`**. Items t
 | Cloud section (hands-on vs concepts) | edit `cloud` in `portfolio.js` |
 | A newer resume | replace `frontend/public/Ganesh_K_B_Resume.pdf` (same file name) |
 | A different hero photo | replace `frontend/src/assets/ganesh-profile.jpg` with a 4:5 portrait (for example 960 × 1200 px, under about 150 KB) keeping the same file name |
-=======
-| A GitHub / Live demo button on a project | set `repoUrl` / `demoUrl` for that project |
-| A certificate link or date | set `url` / `date` on that certificate |
-| Elewate internship dates | set `dates` on the AWS Cloud Intern entry |
-| Infosys end date | change `dates` on the Infosys entry (currently "July 2026 – Present", copied from your resume) |
-| A newer resume | replace `frontend/public/Ganesh_K_B_Resume.pdf` (same file name) |
->>>>>>> origin/main
 
 ## 8. Deployment
 
@@ -219,11 +203,7 @@ Notes: static files for the admin are served by WhiteNoise. Render's free web se
 - CORS allows only the origins you list; the API accepts JSON only.
 - Input is validated in the browser and again on the server; the contact endpoint has a honeypot and a per-IP rate limit.
 - `VITE_*` variables are public: never put secrets in the frontend.
-<<<<<<< HEAD
 - The resume PDF contains your phone number and email. Anyone who visits the site can download it; the Contact section also shows your phone number publicly, so expect some spam calls. Remove `phone` / `phoneHref` from `portfolio.js` and the phone item in `Contact.jsx` if you prefer not to show it.
-=======
-- The resume PDF contains your phone number and email. Anyone who visits the site can download it; the site itself does not display your phone number.
->>>>>>> origin/main
 
 ## 10. Troubleshooting
 

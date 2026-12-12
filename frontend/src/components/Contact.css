@@ -126,7 +126,6 @@
     gap: var(--space-7);
   }
 }
-<<<<<<< HEAD
 
 .contact__name {
   display: inline-flex;
@@ -135,5 +134,3 @@
   min-height: 2.75rem;
   color: var(--text);
 }
-=======
->>>>>>> origin/main

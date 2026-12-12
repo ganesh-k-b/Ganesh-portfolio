@@ -1,10 +1,6 @@
 import { useState } from 'react'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
-<<<<<<< HEAD
 import { FiDownload, FiMail, FiPhone, FiSend, FiUser } from 'react-icons/fi'
-=======
-import { FiMail, FiSend } from 'react-icons/fi'
->>>>>>> origin/main
 import Section from './ui/Section'
 import { profile } from '../data/portfolio'
 import { parseApiError, sendContact } from '../services/api'
@@ -79,11 +75,7 @@ function Contact({ onNotify }) {
   return (
     <Section
       id="contact"
-<<<<<<< HEAD
       index={8}
-=======
-      index={7}
->>>>>>> origin/main
       eyebrow="contact"
       title="Get in touch"
       intro="I'm open to Software Developer Trainee and related roles. Send me a message and I'll reply by email."
@@ -177,26 +169,20 @@ function Contact({ onNotify }) {
         <aside className="contact__info reveal" aria-label="Other ways to reach me">
           <h3>Other ways to reach me</h3>
           <ul>
-<<<<<<< HEAD
             <li className="contact__name">
               <FiUser aria-hidden="true" /> {profile.name}
             </li>
-=======
->>>>>>> origin/main
             <li>
               <a href={`mailto:${profile.email}`}>
                 <FiMail aria-hidden="true" /> {profile.email}
               </a>
             </li>
             <li>
-<<<<<<< HEAD
               <a href={profile.phoneHref}>
                 <FiPhone aria-hidden="true" /> {profile.phone}
               </a>
             </li>
             <li>
-=======
->>>>>>> origin/main
               <a href={profile.github} target="_blank" rel="noopener noreferrer">
                 <FaGithub aria-hidden="true" /> github.com/ganesh-k-b
                 <span className="visually-hidden"> (opens in a new tab)</span>
@@ -208,14 +194,11 @@ function Contact({ onNotify }) {
                 <span className="visually-hidden"> (opens in a new tab)</span>
               </a>
             </li>
-<<<<<<< HEAD
             <li>
               <a href={profile.resumeUrl} download={profile.resumeFileName}>
                 <FiDownload aria-hidden="true" /> Download Resume (PDF)
               </a>
             </li>
-=======
->>>>>>> origin/main
           </ul>
         </aside>
       </div>
